@@ -21,7 +21,7 @@ The script picks the right kernel, device tree and modem setup for each board.
 
 - An iPhone 7 / 7 Plus on **iOS 15.8.8** (build `19H422`), set up and activated, with **no passcode and no Touch ID**. Your data on 15 is kept: 18 goes on a new system volume next to it.
 - A Mac with the Xcode Command Line Tools (clang, python3). Apple silicon Macs also need Rosetta.
-  Or a Linux PC with **Ubuntu 24.04** or the latest version of **Arch Linux**. More support is coming soon, for now, please use one of these distribution.(x86_64; arm64 is also supported). On Linux, run `./linux/setup-linux.sh` once: it installs the packages and builds the host tools into `deps/bin`. The APFS disk images are mounted with FUSE (`apfs-fuse`), so your user must be able to open `/dev/fuse` (standard on Ubuntu 24.04).
+  Or a Linux PC with **Ubuntu 24.04** or the latest version of **Arch Linux**. More support is coming soon, for now, please use one of these distributions. (x86_64; arm64 is also supported). On Linux, run `./linux/setup-linux.sh` once: it installs the packages and builds the host tools into `deps/bin`. The APFS disk images are mounted with FUSE (`apfs-fuse`), so your user must be able to open `/dev/fuse` (standard on Ubuntu 24.04).
 - A Lightning cable.
 - About 20 GB of free disk space for the first run's downloads.
 
